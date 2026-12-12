@@ -39,7 +39,7 @@ jobs:
     - id: 'step-2'
       run: './gradlew wasmJsBrowserDistribution'
     - id: 'step-3'
-      uses: 'actions/configure-pages@v5'
+      uses: 'actions/configure-pages@v6'
     - id: 'step-4'
       uses: 'actions/upload-pages-artifact@v3'
       with:
