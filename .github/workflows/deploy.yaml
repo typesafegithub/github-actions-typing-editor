@@ -41,7 +41,7 @@ jobs:
     - id: 'step-3'
       uses: 'actions/configure-pages@v5'
     - id: 'step-4'
-      uses: 'actions/upload-pages-artifact@v3'
+      uses: 'actions/upload-pages-artifact@v5'
       with:
         path: 'composeApp/build/dist/wasmJs/productionExecutable/'
     - id: 'step-5'
