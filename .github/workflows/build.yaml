@@ -30,7 +30,7 @@ jobs:
     - id: 'step-0'
       uses: 'actions/checkout@v4'
     - id: 'step-1'
-      uses: 'gradle/actions/setup-gradle@v4'
+      uses: 'gradle/actions/setup-gradle@v6'
     - id: 'step-2'
       run: './gradlew build --exclude-task wasmJsBrowserTest'
   build_kotlin_scripts:
